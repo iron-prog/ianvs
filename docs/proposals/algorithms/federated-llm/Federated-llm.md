@@ -83,7 +83,7 @@ Federated large language model (LLM) fine-tuning is a specialized variant of fed
 
 * `sedna_federated_learning.py` implements a simplified **FederatedLearning client**, describing the main behavior of a local training node.
 
-To unify standard FL and LLM-PEFT fine-tuning within a single paradigm, we introduce a parameter named ``if_mode_llm``. The defaukt value is `false`, indicating that the algorithm operates in standard federated learning mode. If the value is set to `true`, the algorithm will switch to LLM fine-tuning mode, enabling the use of LoRA or P-Tuning methods. This allows the same framework to handle both traditional FL tasks and specialized LLM fine-tuning without requiring separate paradigm implementations. 
+To unify standard FL and LLM-PEFT fine-tuning within a single paradigm, we introduce a parameter named ``if_mode_llm``. The default value is `false`, indicating that the algorithm operates in standard federated learning mode. If the value is set to `true`, the algorithm will switch to LLM fine-tuning mode, enabling the use of LoRA or P-Tuning methods. This allows the same framework to handle both traditional FL tasks and specialized LLM fine-tuning without requiring separate paradigm implementations. 
 
 Building on the above principles and the existing architecture of Ianvs, we can extend the **federated learning paradigm** to support tasks such as **federated LLM PEFT** (Parameter-Efficient Fine-Tuning). The following is a typical **task queue diagram** of the benchmarking system under such algorithmic paradigms:
 
@@ -199,7 +199,7 @@ Specifically, our benchmarking framework allows users to test their code multipl
 This design enables users to focus on algorithm evaluation without worrying about low-level configuration details.
 
 ### 3.5 User Example
-For exaample, in a hospital network, clinicians want to tailor a large-language-model chatbot to answer specialty-specific medical questions—yet every dialogue log is packed with protected health information (PHI). Because HIPAA/GDPR strictly prohibit exporting such data, centrally fine-tuning the model is off the table. By switching to **federated parameter-efficient fine-tuning**, each hospital keeps its raw records on-prem and trains a local LoRA adapter; only the tiny weight deltas—stripped of any patient identifiers—are encrypted and shared with the aggregator. Thus, the collective model gains domain expertise while never exposing a single name, lab value, or admission note outside institutional firewalls, fully preserving patient privacy without sacrificing language-model performance.
+For example, in a hospital network, clinicians want to tailor a large-language-model chatbot to answer specialty-specific medical questions—yet every dialogue log is packed with protected health information (PHI). Because HIPAA/GDPR strictly prohibit exporting such data, centrally fine-tuning the model is off the table. By switching to **federated parameter-efficient fine-tuning**, each hospital keeps its raw records on-prem and trains a local LoRA adapter; only the tiny weight deltas—stripped of any patient identifiers—are encrypted and shared with the aggregator. Thus, the collective model gains domain expertise while never exposing a single name, lab value, or admission note outside institutional firewalls, fully preserving patient privacy without sacrificing language-model performance.
 
 ## 4. Road Map
 

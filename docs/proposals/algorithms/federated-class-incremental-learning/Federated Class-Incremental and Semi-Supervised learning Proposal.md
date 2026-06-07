@@ -115,7 +115,7 @@ For implementation detail of federated learning, we plan to add  a module name `
 We will add enumerations for `federated learning` in `ParadigmType` within `core/common/constant` and add enumerations  for `Aggregation` in `ModuleType` to inject the user self implemented aggregation module:
 
 ```python
-# core/common/constatn
+# core/common/constant
 class ParadigmType(Enum):
     """
     Algorithm paradigm type.
@@ -278,12 +278,12 @@ class FederatedClassIncrementalLearning(FederatedLearning):
         
     def helper_function(self,train_infos):
        """
-       perform helper function if user have implmented helper function in aggregation module
+       perform helper function if user have implemented helper function in aggregation module
        """
     
     def evaluation(self, testdataset_files, incremental_round):
        """
-       perfrom some special metrics evaluation like forget rate
+       perform some special metrics evaluation like forget rate
        """
 ```
 

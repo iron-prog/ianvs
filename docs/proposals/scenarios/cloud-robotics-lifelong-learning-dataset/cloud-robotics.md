@@ -121,6 +121,6 @@ The format of json annotation is as follows:
 
 ### Data Annotation
 
-Below are examples of high quality dense pixel annotations of 2500 real-world images. Overlayed colors encode semantic classes. Note that single instances of traffic participants are annotated individually.
+Below are examples of high quality dense pixel annotations of 2500 real-world images. Overlaid colors encode semantic classes. Note that single instances of traffic participants are annotated individually.
 
 ![](./images/annotation.png)

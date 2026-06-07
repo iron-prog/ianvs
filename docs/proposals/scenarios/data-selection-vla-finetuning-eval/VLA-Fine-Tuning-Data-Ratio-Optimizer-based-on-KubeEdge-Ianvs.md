@@ -36,7 +36,7 @@ This project, built on the KubeEdge-Ianvs open platform, targets single-task lea
 ### Design Details
 1. Establishing the VLA Finetuning Framework and Algorithmic Baseline 
    
-   **Obejctive：** Develop a functional foundational framework and algorithmic baseline that supports dynamic scheduling of multi-source heterogeneous data.
+   **Objective：** Develop a functional foundational framework and algorithmic baseline that supports dynamic scheduling of multi-source heterogeneous data.
 
    **Task：** 
    - VLA Model Integration: Integrate a mainstream open-source VLA model into the Ianvs single-task learning framework, establishing the pipeline for training, fine-tuning, and inference. The current baseline model is OpenVLA-7B.
@@ -44,7 +44,7 @@ This project, built on the KubeEdge-Ianvs open platform, targets single-task lea
    - Dataset Support: Implement a unified training pipeline based on the RLDS format to support multi-source heterogeneous datasets, using LIBERO as the primary training dataset.
 2. Development of a Standardized Testing Suite
   
-   **Obejctive:** 
+   **Objective:** 
       
     Within the KubeEdge-Ianvs single-task learning framework, we build a reproducible standardized testing suite based on **OpenVLA + LIBERO + MuJoCo**. The suite not only provides dataset partitioning, a unified success rate metric, and one-click environment configuration scripts for evaluating VLA fine-tuning, but also leverages a **physics-based simulation environment (MuJoCo)** to realistically reproduce robot interactions under diverse tasks and scenarios, forming a comparable and extensible baseline.
 

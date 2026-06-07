@@ -14,7 +14,7 @@ See [here](https://github.com/Frank-lilinjie/ianvs/tree/main/docs/proposals/algo
 
 Two datasets, SYNTHIA, and cityscape, were selected for this project. Because SYNTHIA is often easier to obtain than the real urban road dataset as simulated by the simulator in a real research environment, it is treated as known task data for model pre-training, while the real urban landscape image acquisition requires more resources and is more difficult to obtain, so it is treated as unknown task data.
 
-See [here](https://github.com/Frank-lilinjie/ianvs/tree/main/docs/proposals/algorithms/lifelong-learning/Additional-documentation/curb_detetion_datasets.md) for details
+See [here](https://github.com/Frank-lilinjie/ianvs/tree/main/docs/proposals/algorithms/lifelong-learning/Additional-documentation/curb_detection_datasets.md) for details
 
 
 
@@ -24,7 +24,7 @@ Key settings of the test environment to Open-set recognition are as follows:
 
 ```yaml
 benchmarkingjob:
-  # job name of bechmarking; string type;
+  # job name of benchmarking; string type;
   name: "benchmarkingjob"
   # the url address of job workspace that will reserve the output of tests; string type;
   workspace: "/ianvs/lifelong_learning_bench/workspace"
@@ -109,11 +109,11 @@ algorithm:
         - origins:
             values:
               - [ "real", "sim" ]
-    - type: "unknow_task_recognition"
+    - type: "unknown_task_recognition"
       # name of python module; string type;
       name: "SampleRegonitionByScene"
       # the url address of python module; string type;
-      url: "./examples/curb-detection/lifelong_learning_bench/testalgorithms/rfnet/unknow_task_recognition.py"
+      url: "./examples/curb-detection/lifelong_learning_bench/testalgorithms/rfnet/unknown_task_recognition.py"
        # hyperparameters configuration for the python module; list type;
       hyperparameters:
         -model_path:

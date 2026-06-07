@@ -1,0 +1,18 @@
+[files]
+extend-exclude = [
+    "examples/",
+    "*.py",
+    "*.yaml",
+    "*.yml",
+    "*.svg",
+    "*.txt",
+    "docs/proposals/algorithms/lifelong-learning/Additional-documentation/curb_detetion_datasets.md",
+    "docs/proposals/scenarios/llm-benchmarks/images/changed_sturcture.png",
+    "docs/proposals/algorithms/lifelong-learning/images/unknow.png"
+]
+
+[default.extend-words]
+Didi = "Didi"
+FPR = "FPR"
+laf = "laf"
+ALGORITH = "ALGORITH"

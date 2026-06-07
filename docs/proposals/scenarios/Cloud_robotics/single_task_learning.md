@@ -230,7 +230,7 @@ The benchmark suite will evaluate the performance of semantic segmentation model
 - **TestEnvManager**: This proposal aims to provide an example of semantic segmentation models without altering the core testEnvManager or testCaseController. It preserves the framework's integrity while showcasing its applicability to advanced use cases.
 - **TestCaseController**: Will integrate models and metrics, enabling automated testing for robotic AI applications.
 
-**examples/Cloud-Robotics Strcture:**
+**examples/Cloud-Robotics Structure:**
 
 ```
 Cloud-Robotics

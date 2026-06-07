@@ -117,7 +117,7 @@ Efficient resource utilization is critical for running LLMs on edge devices with
 The architecture of this proposal is shown in the figure below. We leverage the existed TestEnvManager, TestCaseController and StoryManager in Ianvs. 
 
 ![Architecture Diagram](./images/llm-ianvs.png)
-1. **TestEnvManager**, add MMLU and CMMLU as LLM benchmark and Accuracy, Latency, Throughput, Bandwith as metrics.
+1. **TestEnvManager**, add MMLU and CMMLU as LLM benchmark and Accuracy, Latency, Throughput, Bandwidth as metrics.
 
 2. **TestCaseController**, Incorporate INT8 quantization, FP16 mixed precision, sparsity methods,
 
@@ -151,7 +151,7 @@ with read_base():
 datasets = [*siqa_datasets, *winograd_datasets]
 ```
 
-### 4.2 INT8 Quantization And Mixed Preicison
+### 4.2 INT8 Quantization And Mixed Precision
 
 INT8 quantization and FP16 mixed precision are techniques used to optimize the performance of machine learning models:
 
@@ -251,7 +251,7 @@ This method is responsible for executing all configured test cases.
 |-------|-------------|
 | July  | Familiarize with the Ianvs platform and prepare the development environment，Design the project interface and write a detailed user guide. |
 | August| Develop functionalities to support various dataset formats and model invocation visualization，Test various LLMs and generate detailed benchmarking reports. |
-| Septembter| Integrate the benchmarking suite into the model training process for real-time evaluation and optimization. |
+| September| Integrate the benchmarking suite into the model training process for real-time evaluation and optimization. |
 
 
 ## Reference

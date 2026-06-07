@@ -16,7 +16,7 @@ The `EdgeModel` is the model that will be deployed on your local machine, suppor
 
 For `EdgeModel`, the open parameters are:
 
-| Parameter Name         | Type  | Description                                                  | Defalut                  |
+| Parameter Name         | Type  | Description                                                  | Default                  |
 | ---------------------- | ----- | ------------------------------------------------------------ | ------------------------ |
 | model                  | str   | model name                                                   | Qwen/Qwen2-1.5B-Instruct |
 | backend                | str   | model serving framework                                      | huggingface              |
@@ -33,7 +33,7 @@ The `CloudModel` represents the model on cloud, it will call LLM API via OpenAI 
 
 For `CloudModel`, the open parameters are:
 
-| Parameter Name     | Type | Description                                                  | Defalut     |
+| Parameter Name     | Type | Description                                                  | Default     |
 | ------------------ | ---- | ------------------------------------------------------------ | ----------- |
 | model              | str  | model name                                                   | gpt-4o-mini |
 | temperature        | float  | What sampling temperature to use, between 0 and 2            | 0.8         |
@@ -108,7 +108,7 @@ algorithm:
               - "vllm"
         - temperature:
             # What sampling temperature to use, between 0 and 2; float type;
-            # For reproducable results, the temperature should be set to 0;
+            # For reproducible results, the temperature should be set to 0;
             values:
               - 0
         - top_p:
@@ -132,7 +132,7 @@ algorithm:
             values:
               - 0.9
         -  use_cache:
-            # Whether to use reponse cache; boolean type;
+            # Whether to use response cache; boolean type;
             values:
               - true
 

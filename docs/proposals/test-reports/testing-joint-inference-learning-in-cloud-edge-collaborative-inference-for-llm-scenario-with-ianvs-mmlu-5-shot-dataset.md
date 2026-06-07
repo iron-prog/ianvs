@@ -1,6 +1,6 @@
 # Testing Joint Inference Learning in Cloud Edge Collaborative Inference for LLM Scenario with Ianvs-MMLU-5-shot dataset
 
-The Deatils of Cloud Edge Collaborative Inference for LLM Scenario can be found [here](../scenarios/cloud-edge-collaborative-inference-for-llm/mmlu-5-shot.md) and the details of query-routing algorithm can be found [here](../algorithms/joint-inference/query-routing.md). 
+The Details of Cloud Edge Collaborative Inference for LLM Scenario can be found [here](../scenarios/cloud-edge-collaborative-inference-for-llm/mmlu-5-shot.md) and the details of query-routing algorithm can be found [here](../algorithms/joint-inference/query-routing.md). 
 
 ## Benchmark Settings
 
@@ -88,7 +88,7 @@ algorithm:
               - "vllm"
         - temperature:
             # What sampling temperature to use, between 0 and 2; float type;
-            # For reproducable results, the temperature should be set to 0;
+            # For reproducible results, the temperature should be set to 0;
             values:
               - 0
         - top_p:
@@ -112,7 +112,7 @@ algorithm:
             values:
               - 0.9
         -  use_cache:
-            # Whether to use reponse cache; boolean type;
+            # Whether to use response cache; boolean type;
             values:
               - true
 
@@ -156,10 +156,10 @@ The final `benchmarkingjob.yaml` for `cloud-edge-collaborative-inference-for-llm
 ```yaml
 # benchmarkingjob.yaml
 benchmarkingjob:
-  # job name of bechmarking; string type;
+  # job name of benchmarking; string type;
   name: "benchmarkingjob"
   # the url address of job workspace that will reserve the output of tests; string type;
-  # "~/" cannot be identified, so must be relative path or absoulute path
+  # "~/" cannot be identified, so must be relative path or absolute path
   workspace: "./workspace-mmlu"
 
   hard_example_mining_mode: "mining-then-inference"

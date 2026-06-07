@@ -275,7 +275,7 @@ jobs:
 ```
 The above file: setup the environment, prepare dataset and models, runs the benchmarking job, validates the output and then uploads the artifacts for debugging. 
 
-Similarily, workflows for other old examples will be added based on their running instructions. 
+Similarly, workflows for other old examples will be added based on their running instructions. 
 
 Hence, in summary, the goal of developing CI-CD pipelines will be to ensure that:
 

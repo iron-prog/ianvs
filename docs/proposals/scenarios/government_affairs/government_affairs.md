@@ -211,8 +211,8 @@ embedding = HuggingFaceEmbeddings(
 
 # Processing and storage
 loaded_docs = load_documents("./knowledge_base")
-splitted_docs = split_documents(loaded_docs)
-vector_db = FAISS.from_documents(splitted_docs, embedding)
+split_docs = split_documents(loaded_docs)
+vector_db = FAISS.from_documents(split_docs, embedding)
 
 # Save index
 vector_db.save_local("./vector_store")

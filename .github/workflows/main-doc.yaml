@@ -1,20 +1,26 @@
-name: CI
+name: Document Checks
 
 on:
-  push:
-    branches:
-      - main
-    tags:
-    paths:
-      - '**.md'
   pull_request:
+    paths:
+      - '**/*.md'
+      - 'docs/**'
 
 jobs:
-  pylint:
-    runs-on: ubuntu-22.04
-    name: pylint
-    strategy:
-      matrix:
-        python-version: [ "3.7", "3.8", "3.9" ]
+  spell-check:
+    name: Spell Check
+    runs-on: ubuntu-latest
+    # Non-blocking: warnings only, never prevents merging
+    continue-on-error: true
     steps:
-      - run: 'echo "only docs modified, no need to trigger CI"'
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install typos
+        run: |
+          curl -fsSL https://github.com/crate-ci/typos/releases/latest/download/typos-x86_64-unknown-linux-musl.tar.gz \
+            | tar -xz -C /usr/local/bin typos
+
+      - name: Run spell check on docs
+        run: typos docs/ --config _typos.toml
+        continue-on-error: true

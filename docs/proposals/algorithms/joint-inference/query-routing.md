@@ -63,7 +63,7 @@ Thus, Query Routing is a very useful cloud-edge collaboration strategy based on 
 
 -  Not all tasks require calling top-tier models: For tasks like translation, organization, summarization, data formatting,and casual conversation, small models with 3B parameters or less can achieve satisfactory results.
 
-These two facts suggest that if we can call different models based on the difficulty of the task, it will help save unnecessary API calls and thus reduce costs. Additionally, if edge device prformance is sufficient, locally deployed small models can also demonstrate excellent latency and throughput metrics, further enhancing user experience.
+These two facts suggest that if we can call different models based on the difficulty of the task, it will help save unnecessary API calls and thus reduce costs. Additionally, if edge device performance is sufficient, locally deployed small models can also demonstrate excellent latency and throughput metrics, further enhancing user experience.
 
 ### Details of Design 
 
@@ -88,7 +88,7 @@ The `EdgeModel` is the model that will be deployed on the local machine, support
 
 For `EdgeModel`, the open parameters are:
 
-| Parameter Name         | Type  | Description                                                  | Defalut                  |
+| Parameter Name         | Type  | Description                                                  | Default                  |
 | ---------------------- | ----- | ------------------------------------------------------------ | ------------------------ |
 | model                  | str   | model name                                                   | Qwen/Qwen2-1.5B-Instruct |
 | backend                | str   | model serving framework                                      | huggingface              |
@@ -105,7 +105,7 @@ The `CloudModel` represents the model on cloud, it will call LLM API via OpenAI 
 
 For `CloudModel`, the open parameters are:
 
-| Parameter Name     | Type | Description                                                  | Defalut     |
+| Parameter Name     | Type | Description                                                  | Default     |
 | ------------------ | ---- | ------------------------------------------------------------ | ----------- |
 | model              | str  | model name                                                   | gpt-4o-mini |
 | temperature        | float  | What sampling temperature to use, between 0 and 2            | 0.8         |

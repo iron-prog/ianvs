@@ -260,7 +260,7 @@ The dataset captures the entire assembly workflow, from initial component detect
 
 1.**RGB and Depth Images**: High-resolution visual input from a simulated camera in '.png' format will be obtained for preserving the quality of both color and depth information without artifacts.
 
-2.**Force/Torque Sensor Data**: Readings from the robot's wrist, providing haptic feedback on contact events during manipulation.This data should be logged in `.csv` or `.json` format for easy to read abd parse for data analysis and training.
+2.**Force/Torque Sensor Data**: Readings from the robot's wrist, providing haptic feedback on contact events during manipulation.This data should be logged in `.csv` or `.json` format for easy to read and parse for data analysis and training.
 
 3.**Metadata**: Labeled information on object poses, robot joint states, and the success or failure of each step.
 
@@ -291,7 +291,7 @@ deformable_assembly_dataset/
 
 ---
 
-## Outcomes and Metrices
+## Outcomes and Metrics
 
 
 ### Key Outcomes

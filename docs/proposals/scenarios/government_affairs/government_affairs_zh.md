@@ -252,8 +252,8 @@ embedding = HuggingFaceEmbeddings(
 
 # 处理并存储
 loaded_docs = load_documents("./知识库")
-splitted_docs = split_documents(loaded_docs)
-vector_db = FAISS.from_documents(splitted_docs, embedding)
+split_docs = split_documents(loaded_docs)
+vector_db = FAISS.from_documents(split_docs, embedding)
 
 # 保存索引
 vector_db.save_local("./vector_store")
